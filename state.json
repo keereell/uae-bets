@@ -245,6 +245,31 @@
    }
   },
   "pinnacle": {
+   "Al Wahda — Al Wasl": {
+    "home": 3.02,
+    "away": 2.15,
+    "draw": 3.77
+   },
+   "Al Dhafra — Bani Yas": {
+    "home": 3.2,
+    "away": 2.0700000000000003,
+    "draw": 3.75
+   },
+   "Hatta — Al Ittihad Kalba": {
+    "home": 3.7,
+    "away": 1.8928571428571428,
+    "draw": 3.78
+   },
+   "Al Jazira — Al Ain": {
+    "home": 3.07,
+    "away": 2.23,
+    "draw": 3.49
+   },
+   "Sharjah FC — Khor Fakkan Club": {
+    "home": 1.432900432900433,
+    "away": 6.23,
+    "draw": 4.74
+   },
    "Ajman — Dubai United": {
     "home": 1.9803921568627452,
     "away": 3.45,
@@ -254,34 +279,9 @@
     "home": 3.4,
     "away": 1.9433962264150944,
     "draw": 3.93
-   },
-   "Al Dhafra — Bani Yas": {
-    "home": 3.2,
-    "away": 2.0700000000000003,
-    "draw": 3.77
-   },
-   "Sharjah FC — Khor Fakkan Club": {
-    "home": 1.432900432900433,
-    "away": 6.23,
-    "draw": 4.74
-   },
-   "Al Jazira — Al Ain": {
-    "home": 3.07,
-    "away": 2.23,
-    "draw": 3.49
-   },
-   "Hatta — Al Ittihad Kalba": {
-    "home": 3.69,
-    "away": 1.8695652173913042,
-    "draw": 3.87
-   },
-   "Al Wahda — Al Wasl": {
-    "home": 3.02,
-    "away": 2.15,
-    "draw": 3.77
    }
   },
-  "checked_at": "2026-11-29T03:03Z"
+  "checked_at": "2026-11-29T13:23Z"
  },
  "pause_notice": "2026-11-19",
  "forecast_key": "2026-12-03:Al-Wahda-Al Wasl|2026-12-03:Jazira Abu Dhabi-Al Ain|2026-12-04:Ajman Club-Dubai United|2026-12-04:Al Nasr Dubai-Shabab Al Ahly|2026-12-05:Al Dhafra-Baniyas|2026-12-05:Hatta Club-Kalba|2026-12-05:Sharjah SC-Khor Fakkan",
