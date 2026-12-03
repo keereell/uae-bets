@@ -115,8 +115,8 @@
    "at": "2026-12-03T15:19Z"
   }
  },
- "last_run": "2026-12-03T15:19Z",
- "runs": 297,
+ "last_run": "2026-12-03T21:35Z",
+ "runs": 298,
  "watch": {
   "fixtures": {
    "4866901": "Al-Wahda — Al Wasl",
@@ -231,6 +231,6 @@
   "checked_at": "2026-12-03T21:33Z"
  },
  "pause_notice": "2026-11-19",
- "forecast_key": "2026-12-03:Jazira Abu Dhabi-Al Ain|2026-12-04:Ajman Club-Dubai United|2026-12-04:Al Nasr Dubai-Shabab Al Ahly|2026-12-05:Al Dhafra-Baniyas|2026-12-05:Hatta Club-Kalba|2026-12-05:Sharjah SC-Khor Fakkan",
- "forecast_at": "2026-12-03T15:19Z"
+ "forecast_key": "2026-12-04:Ajman Club-Dubai United|2026-12-04:Al Nasr Dubai-Shabab Al Ahly|2026-12-05:Al Dhafra-Baniyas|2026-12-05:Hatta Club-Kalba|2026-12-05:Sharjah SC-Khor Fakkan",
+ "forecast_at": "2026-12-03T21:35Z"
 }
