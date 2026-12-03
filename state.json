@@ -107,10 +107,16 @@
    "кэф": 1.9,
    "ярус": "3",
    "at": "2026-12-03T11:04Z"
+  },
+  "Аль-Дафра — Банияс|1X2||1": {
+   "ev": 0.27816372295873326,
+   "кэф": 3.1,
+   "ярус": "3",
+   "at": "2026-12-03T15:19Z"
   }
  },
- "last_run": "2026-12-03T11:34Z",
- "runs": 296,
+ "last_run": "2026-12-03T15:19Z",
+ "runs": 297,
  "watch": {
   "fixtures": {
    "4866901": "Al-Wahda — Al Wasl",
@@ -259,6 +265,6 @@
   "checked_at": "2026-12-03T11:02Z"
  },
  "pause_notice": "2026-11-19",
- "forecast_key": "2026-12-03:Al-Wahda-Al Wasl|2026-12-03:Jazira Abu Dhabi-Al Ain|2026-12-04:Ajman Club-Dubai United|2026-12-04:Al Nasr Dubai-Shabab Al Ahly|2026-12-05:Al Dhafra-Baniyas|2026-12-05:Hatta Club-Kalba|2026-12-05:Sharjah SC-Khor Fakkan",
- "forecast_at": "2026-11-28T17:26Z"
+ "forecast_key": "2026-12-03:Jazira Abu Dhabi-Al Ain|2026-12-04:Ajman Club-Dubai United|2026-12-04:Al Nasr Dubai-Shabab Al Ahly|2026-12-05:Al Dhafra-Baniyas|2026-12-05:Hatta Club-Kalba|2026-12-05:Sharjah SC-Khor Fakkan",
+ "forecast_at": "2026-12-03T15:19Z"
 }
