@@ -115,8 +115,8 @@
    "at": "2026-12-03T15:19Z"
   }
  },
- "last_run": "2026-12-04T11:05Z",
- "runs": 300,
+ "last_run": "2026-12-04T15:40Z",
+ "runs": 301,
  "watch": {
   "fixtures": {
    "4866899": "Ajman Club — Dubai United",
@@ -197,6 +197,6 @@
   "checked_at": "2026-12-04T15:38Z"
  },
  "pause_notice": "2026-11-19",
- "forecast_key": "2026-12-04:Ajman Club-Dubai United|2026-12-04:Al Nasr Dubai-Shabab Al Ahly|2026-12-05:Al Dhafra-Baniyas|2026-12-05:Hatta Club-Kalba|2026-12-05:Sharjah SC-Khor Fakkan",
- "forecast_at": "2026-12-03T21:35Z"
+ "forecast_key": "2026-12-04:Al Nasr Dubai-Shabab Al Ahly|2026-12-05:Al Dhafra-Baniyas|2026-12-05:Hatta Club-Kalba|2026-12-05:Sharjah SC-Khor Fakkan|2026-12-12:Al Ain-Hatta Club|2026-12-12:Al Wasl-Sharjah SC|2026-12-12:Baniyas-Shabab Al Ahly",
+ "forecast_at": "2026-12-04T15:40Z"
 }
