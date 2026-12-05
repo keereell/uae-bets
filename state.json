@@ -121,8 +121,8 @@
    "at": "2026-12-05T03:40Z"
   }
  },
- "last_run": "2026-12-05T14:00Z",
- "runs": 306,
+ "last_run": "2026-12-05T17:51Z",
+ "runs": 307,
  "watch": {
   "fixtures": {
    "4866897": "Hatta Club — Kalba",
@@ -200,6 +200,6 @@
   "checked_at": "2026-12-05T17:49Z"
  },
  "pause_notice": "2026-11-19",
- "forecast_key": "2026-12-05:Al Dhafra-Baniyas|2026-12-05:Sharjah SC-Khor Fakkan|2026-12-12:Al Ain-Hatta Club|2026-12-12:Al Wasl-Sharjah SC|2026-12-12:Baniyas-Shabab Al Ahly|2026-12-13:Kalba-Al-Wahda|2026-12-13:Khor Fakkan-Ajman Club",
- "forecast_at": "2026-12-05T14:00Z"
+ "forecast_key": "2026-12-12:Al Ain-Hatta Club|2026-12-12:Al Wasl-Sharjah SC|2026-12-12:Baniyas-Shabab Al Ahly|2026-12-13:Al Dhafra-Al Nasr Dubai|2026-12-13:Dubai United-Jazira Abu Dhabi|2026-12-13:Kalba-Al-Wahda|2026-12-13:Khor Fakkan-Ajman Club",
+ "forecast_at": "2026-12-05T17:51Z"
 }
