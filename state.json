@@ -167,13 +167,29 @@
     "Двойной исход|X2": 2.4,
     "Двойной исход|12": 1.17,
     "Двойной исход|1X": 1.12
+   },
+   "Аль-Айн — Хатта": {
+    "Фактический исход|P1": 1.11,
+    "Фактический исход|P2": 14.0,
+    "Фактический исход|X": 9.2,
+    "Фора|Kf_F1": 2.0,
+    "Фора|Kf_F2": 1.72,
+    "Тотал|Tm": 2.08,
+    "Тотал|Tb": 1.67,
+    "Двойной исход|X2": 5.5,
+    "Двойной исход|12": 1.03
    }
   },
   "pinnacle": {
+   "Al Ain — Hatta": {
+    "home": 1.10989010989011,
+    "away": 13.42,
+    "draw": 9.62
+   },
    "Sharjah FC — Khor Fakkan Club": {
-    "home": 1.5714285714285714,
-    "away": 5.33,
-    "draw": 4.43
+    "home": 1.5847953216374269,
+    "away": 5.24,
+    "draw": 4.4
    },
    "Al Dhafra — Bani Yas": {
     "home": 3.47,
@@ -181,7 +197,7 @@
     "draw": 3.91
    }
   },
-  "checked_at": "2026-12-05T13:20Z"
+  "checked_at": "2026-12-05T13:59Z"
  },
  "pause_notice": "2026-11-19",
  "forecast_key": "2026-12-05:Al Dhafra-Baniyas|2026-12-05:Hatta Club-Kalba|2026-12-05:Sharjah SC-Khor Fakkan|2026-12-12:Al Ain-Hatta Club|2026-12-12:Al Wasl-Sharjah SC|2026-12-12:Baniyas-Shabab Al Ahly|2026-12-13:Kalba-Al-Wahda|2026-12-13:Khor Fakkan-Ajman Club",
