@@ -125,9 +125,6 @@
  "runs": 309,
  "watch": {
   "fixtures": {
-   "4866897": "Hatta Club — Kalba",
-   "4866895": "Sharjah SC — Khor Fakkan",
-   "4866896": "Al Dhafra — Baniyas",
    "4866893": "Baniyas — Shabab Al Ahly",
    "4866894": "Al Ain — Hatta Club",
    "4866892": "Al Wasl — Sharjah SC",
@@ -181,6 +178,11 @@
    }
   },
   "pinnacle": {
+   "Al Ain — Hatta": {
+    "home": 1.1150747986191023,
+    "away": 14.1,
+    "draw": 9.97
+   },
    "Bani Yas — Shabab Al Ahli": {
     "home": 4.62,
     "away": 1.5780346820809248,
@@ -190,14 +192,9 @@
     "home": 1.8,
     "away": 4.470000000000001,
     "draw": 3.51
-   },
-   "Al Ain — Hatta": {
-    "home": 1.1150747986191023,
-    "away": 14.1,
-    "draw": 9.97
    }
   },
-  "checked_at": "2026-12-05T23:46Z"
+  "checked_at": "2026-12-06T03:15Z"
  },
  "pause_notice": "2026-11-19",
  "forecast_key": "2026-12-12:Al Ain-Hatta Club|2026-12-12:Al Wasl-Sharjah SC|2026-12-12:Baniyas-Shabab Al Ahly|2026-12-13:Al Dhafra-Al Nasr Dubai|2026-12-13:Dubai United-Jazira Abu Dhabi|2026-12-13:Kalba-Al-Wahda|2026-12-13:Khor Fakkan-Ajman Club",
