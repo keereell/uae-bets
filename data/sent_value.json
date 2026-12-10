@@ -1,58 +1,9 @@
 {
- "Al Nasr Dubai|Shabab Al Ahly|U3|2026-12-04": {
-  "ev": 0.05343149398988767,
-  "price": 1.88,
-  "book": "marathon",
-  "ko": 1796397900.0,
-  "at": "2026-11-27T17:18Z"
- },
- "Al Nasr Dubai|Shabab Al Ahly|U2.5|2026-12-04": {
-  "ev": 0.08065982051829512,
-  "price": 2.5,
+ "Baniyas|Shabab Al Ahly|AH2-1|2026-12-12": {
+  "ev": 0.015559392375506187,
+  "price": 2.1,
   "book": "baltbet",
-  "ko": 1796397900.0,
-  "at": "2026-11-27T17:23Z"
- },
- "Al Nasr Dubai|Shabab Al Ahly|U3.5|2026-12-04": {
-  "ev": 0.038690984142118356,
-  "price": 1.58,
-  "book": "baltbet",
-  "ko": 1796397900.0,
-  "at": "2026-11-27T17:23Z"
- },
- "Al Nasr Dubai|Shabab Al Ahly|AH1+1.5|2026-12-04": {
-  "ev": 0.012946698592986028,
-  "price": 1.4,
-  "book": "fonbet",
-  "ko": 1796397900.0,
-  "at": "2026-12-03T11:40Z"
- },
- "Sharjah SC|Khor Fakkan|2|2026-12-05": {
-  "ev": 0.12808557885801086,
-  "price": 6.21,
-  "book": "zenit",
-  "ko": 1796484300.0,
-  "at": "2026-12-05T06:35Z"
- },
- "Sharjah SC|Khor Fakkan|AH2+1|2026-12-05": {
-  "ev": 0.0947381168770769,
-  "price": 2.04,
-  "book": "zenit",
-  "ko": 1796484300.0,
-  "at": "2026-12-05T06:49Z"
- },
- "Sharjah SC|Khor Fakkan|U3|2026-12-05": {
-  "ev": 0.03439905022577672,
-  "price": 1.77,
-  "book": "zenit",
-  "ko": 1796484300.0,
-  "at": "2026-12-05T15:13Z"
- },
- "Sharjah SC|Khor Fakkan|U2.5|2026-12-05": {
-  "ev": 0.012390406581235469,
-  "price": 2.26,
-  "book": "zenit",
-  "ko": 1796484300.0,
-  "at": "2026-12-05T15:16Z"
+  "ko": 1797079500.0,
+  "at": "2026-12-10T09:02Z"
  }
 }
