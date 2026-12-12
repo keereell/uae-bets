@@ -162,18 +162,21 @@
    "4866922": "Al Ain — Ajman Club",
    "4866918": "Al-Wahda — Hatta Club",
    "4866919": "Shabab Al Ahly — Kalba",
-   "4866917": "Jazira Abu Dhabi — Baniyas"
+   "4866917": "Jazira Abu Dhabi — Baniyas",
+   "4866877": "Dubai United — Al Ain",
+   "4866875": "Al Dhafra — Ajman Club",
+   "4866876": "Al Wasl — Al Nasr Dubai"
   },
   "betcity": {
    "Аль-Айн — Хатта": {
-    "Фактический исход|P1": 1.11,
-    "Фактический исход|P2": 14.0,
-    "Фактический исход|X": 9.2,
-    "Фора|Kf_F1": 2.0,
-    "Фора|Kf_F2": 1.72,
-    "Тотал|Tm": 2.08,
-    "Тотал|Tb": 1.67,
-    "Двойной исход|X2": 5.5,
+    "Фактический исход|P1": 1.1,
+    "Фактический исход|P2": 15.5,
+    "Фактический исход|X": 9.3,
+    "Фора|Kf_F1": 1.96,
+    "Фора|Kf_F2": 1.75,
+    "Тотал|Tm": 2.06,
+    "Тотал|Tb": 1.68,
+    "Двойной исход|X2": 5.8,
     "Двойной исход|12": 1.03
    },
    "Банияс — Шабаб Аль-Ахли Дубай": {
@@ -250,43 +253,43 @@
    }
   },
   "pinnacle": {
-   "Dubai United — Al Jazira": {
-    "home": 5.9,
-    "away": 1.423728813559322,
-    "draw": 5.06
+   "Al Dhafra — Al-Nasr Dubai": {
+    "home": 4.46,
+    "away": 1.641025641025641,
+    "draw": 4.279999999999999
+   },
+   "Bani Yas — Shabab Al Ahli": {
+    "home": 4.73,
+    "away": 1.617283950617284,
+    "draw": 4.5600000000000005
    },
    "Khor Fakkan Club — Ajman": {
     "home": 2.85,
     "away": 2.3,
     "draw": 3.62
    },
-   "Al Dhafra — Al-Nasr Dubai": {
-    "home": 4.46,
-    "away": 1.641025641025641,
-    "draw": 4.279999999999999
-   },
    "Al Ittihad Kalba — Al Wahda": {
     "home": 3.81,
     "away": 1.8695652173913042,
     "draw": 3.77
    },
-   "Bani Yas — Shabab Al Ahli": {
-    "home": 4.6899999999999995,
-    "away": 1.6097560975609757,
-    "draw": 4.54
-   },
    "Al Ain — Hatta": {
-    "home": 1.1194743130227,
-    "away": 15.03,
-    "draw": 10.35
+    "home": 1.1223990208078336,
+    "away": 15.42,
+    "draw": 10.54
    },
    "Al Wasl — Sharjah FC": {
     "home": 1.9174311926605505,
     "away": 4.029999999999999,
     "draw": 3.53
+   },
+   "Dubai United — Al Jazira": {
+    "home": 5.73,
+    "away": 1.4464285714285714,
+    "draw": 4.91
    }
   },
-  "checked_at": "2026-12-11T21:40Z"
+  "checked_at": "2026-12-12T02:16Z"
  },
  "pause_notice": "2026-11-19",
  "forecast_key": "2026-12-12:Al Ain-Hatta Club|2026-12-12:Al Wasl-Sharjah SC|2026-12-12:Baniyas-Shabab Al Ahly|2026-12-13:Al Dhafra-Al Nasr Dubai|2026-12-13:Dubai United-Jazira Abu Dhabi|2026-12-13:Kalba-Al-Wahda|2026-12-13:Khor Fakkan-Ajman Club",
