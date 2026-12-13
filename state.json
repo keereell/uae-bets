@@ -119,9 +119,6 @@
  "runs": 333,
  "watch": {
   "fixtures": {
-   "4866893": "Baniyas — Shabab Al Ahly",
-   "4866894": "Al Ain — Hatta Club",
-   "4866892": "Al Wasl — Sharjah SC",
    "4866890": "Kalba — Al-Wahda",
    "4866891": "Khor Fakkan — Ajman Club",
    "4866888": "Dubai United — Jazira Abu Dhabi",
@@ -141,7 +138,11 @@
    "4866917": "Jazira Abu Dhabi — Baniyas",
    "4866877": "Dubai United — Al Ain",
    "4866875": "Al Dhafra — Ajman Club",
-   "4866876": "Al Wasl — Al Nasr Dubai"
+   "4866876": "Al Wasl — Al Nasr Dubai",
+   "4866874": "Baniyas — Sharjah SC",
+   "4866878": "Khor Fakkan — Kalba",
+   "4866879": "Al-Wahda — Jazira Abu Dhabi",
+   "4866880": "Hatta Club — Shabab Al Ahly"
   },
   "betcity": {
    "Аль-Иттихад Калба — Аль-Вахда Абу-Даби": {
@@ -194,28 +195,28 @@
    }
   },
   "pinnacle": {
+   "Al Dhafra — Al-Nasr Dubai": {
+    "home": 4.529999999999999,
+    "away": 1.6578947368421053,
+    "draw": 4.34
+   },
    "Khor Fakkan Club — Ajman": {
-    "home": 2.71,
-    "away": 2.45,
-    "draw": 3.66
+    "home": 2.74,
+    "away": 2.48,
+    "draw": 3.63
    },
    "Al Ittihad Kalba — Al Wahda": {
-    "home": 3.61,
-    "away": 1.970873786407767,
-    "draw": 3.75
+    "home": 3.65,
+    "away": 1.99009900990099,
+    "draw": 3.72
    },
    "Dubai United — Al Jazira": {
     "home": 6.42,
     "away": 1.4098360655737705,
     "draw": 5.2
-   },
-   "Al Dhafra — Al-Nasr Dubai": {
-    "home": 4.529999999999999,
-    "away": 1.6578947368421053,
-    "draw": 4.34
    }
   },
-  "checked_at": "2026-12-12T20:22Z"
+  "checked_at": "2026-12-13T00:58Z"
  },
  "pause_notice": "2026-11-19",
  "forecast_key": "2026-12-13:Al Dhafra-Al Nasr Dubai|2026-12-13:Dubai United-Jazira Abu Dhabi|2026-12-13:Kalba-Al-Wahda|2026-12-13:Khor Fakkan-Ajman Club",
