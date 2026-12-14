@@ -125,10 +125,6 @@
  "runs": 338,
  "watch": {
   "fixtures": {
-   "4866890": "Kalba — Al-Wahda",
-   "4866891": "Khor Fakkan — Ajman Club",
-   "4866888": "Dubai United — Jazira Abu Dhabi",
-   "4866889": "Al Dhafra — Al Nasr Dubai",
    "4866886": "Kalba — Baniyas",
    "4866887": "Hatta Club — Dubai United",
    "4866882": "Ajman Club — Al Wasl",
@@ -222,7 +218,7 @@
     "draw": 5.43
    }
   },
-  "checked_at": "2026-12-13T09:40Z"
+  "checked_at": "2026-12-14T00:39Z"
  },
  "pause_notice": "2026-11-19",
  "forecast_key": "2026-12-13:Al Dhafra-Al Nasr Dubai|2026-12-13:Dubai United-Jazira Abu Dhabi|2026-12-13:Kalba-Al-Wahda|2026-12-13:Khor Fakkan-Ajman Club",
