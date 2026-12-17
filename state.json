@@ -170,9 +170,36 @@
     "Фора|Kf_F2": 1.88,
     "Тотал|Tm": 1.61,
     "Тотал|Tb": 2.18
+   },
+   "Аль-Шарджа — Аль-Айн": {
+    "Фактический исход|P1": 3.4,
+    "Фактический исход|P2": 1.94,
+    "Фактический исход|X": 3.7,
+    "Фора|Kf_F1": 2.55,
+    "Фора|Kf_F2": 1.45,
+    "Тотал|Tm": 2.12,
+    "Тотал|Tb": 1.64,
+    "Двойной исход|X2": 1.27,
+    "Двойной исход|12": 1.23,
+    "Двойной исход|1X": 1.77
    }
   },
   "pinnacle": {
+   "Hatta — Dubai United": {
+    "home": 3.28,
+    "away": 2.05,
+    "draw": 3.71
+   },
+   "Sharjah FC — Al Ain": {
+    "home": 3.44,
+    "away": 1.9433962264150944,
+    "draw": 3.88
+   },
+   "Al-Nasr Dubai — Khor Fakkan Club": {
+    "home": 1.5464480874316942,
+    "away": 5.01,
+    "draw": 4.51
+   },
    "Al Ittihad Kalba — Bani Yas": {
     "home": 2.37,
     "away": 2.79,
@@ -182,19 +209,9 @@
     "home": 4.3,
     "away": 1.606060606060606,
     "draw": 4.7
-   },
-   "Al-Nasr Dubai — Khor Fakkan Club": {
-    "home": 1.5464480874316942,
-    "away": 5.01,
-    "draw": 4.51
-   },
-   "Hatta — Dubai United": {
-    "home": 3.28,
-    "away": 2.05,
-    "draw": 3.71
    }
   },
-  "checked_at": "2026-12-17T15:40Z"
+  "checked_at": "2026-12-17T20:00Z"
  },
  "pause_notice": "2026-12-23",
  "forecast_key": "2026-12-23:Ajman Club-Al Wasl|2026-12-23:Hatta Club-Dubai United|2026-12-23:Kalba-Baniyas|2026-12-24:Al Nasr Dubai-Khor Fakkan|2026-12-24:Sharjah SC-Al Ain|2026-12-25:Jazira Abu Dhabi-Al Dhafra|2026-12-25:Shabab Al Ahly-Al-Wahda",
