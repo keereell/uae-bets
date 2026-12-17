@@ -166,18 +166,18 @@
     "away": 1.65359477124183,
     "draw": 4.66
    },
-   "Al Ittihad Kalba — Bani Yas": {
-    "home": 2.37,
-    "away": 2.79,
-    "draw": 3.57
-   },
    "Hatta — Dubai United": {
     "home": 3.28,
     "away": 2.05,
     "draw": 3.71
+   },
+   "Al Ittihad Kalba — Bani Yas": {
+    "home": 2.37,
+    "away": 2.79,
+    "draw": 3.57
    }
   },
-  "checked_at": "2026-12-16T23:44Z"
+  "checked_at": "2026-12-17T02:24Z"
  },
  "pause_notice": "2026-12-23",
  "forecast_key": "2026-12-23:Ajman Club-Al Wasl|2026-12-23:Hatta Club-Dubai United|2026-12-23:Kalba-Baniyas|2026-12-24:Al Nasr Dubai-Khor Fakkan|2026-12-24:Sharjah SC-Al Ain",
