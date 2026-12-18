@@ -185,15 +185,15 @@
    }
   },
   "pinnacle": {
+   "Hatta — Dubai United": {
+    "home": 3.28,
+    "away": 2.05,
+    "draw": 3.71
+   },
    "Ajman — Al Wasl": {
     "home": 4.3,
     "away": 1.606060606060606,
     "draw": 4.7
-   },
-   "Sharjah FC — Al Ain": {
-    "home": 3.47,
-    "away": 1.9523809523809523,
-    "draw": 3.79
    },
    "Al Ittihad Kalba — Bani Yas": {
     "home": 2.37,
@@ -205,13 +205,13 @@
     "away": 5.01,
     "draw": 4.51
    },
-   "Hatta — Dubai United": {
-    "home": 3.28,
-    "away": 2.05,
-    "draw": 3.71
+   "Sharjah FC — Al Ain": {
+    "home": 3.47,
+    "away": 1.9523809523809523,
+    "draw": 3.79
    }
   },
-  "checked_at": "2026-12-17T21:44Z"
+  "checked_at": "2026-12-18T01:30Z"
  },
  "pause_notice": "2026-12-23",
  "forecast_key": "2026-12-23:Ajman Club-Al Wasl|2026-12-23:Hatta Club-Dubai United|2026-12-23:Kalba-Baniyas|2026-12-24:Al Nasr Dubai-Khor Fakkan|2026-12-24:Sharjah SC-Al Ain|2026-12-25:Jazira Abu Dhabi-Al Dhafra|2026-12-25:Shabab Al Ahly-Al-Wahda",
