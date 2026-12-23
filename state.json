@@ -109,8 +109,8 @@
    "at": "2026-12-23T11:31Z"
   }
  },
- "last_run": "2026-12-23T16:25Z",
- "runs": 379,
+ "last_run": "2026-12-23T16:37Z",
+ "runs": 380,
  "watch": {
   "fixtures": {
    "4866886": "Kalba — Baniyas",
@@ -209,6 +209,6 @@
   "checked_at": "2026-12-23T16:23Z"
  },
  "pause_notice": "2026-12-23",
- "forecast_key": "2026-12-23:Ajman Club-Al Wasl|2026-12-24:Al Nasr Dubai-Khor Fakkan|2026-12-24:Sharjah SC-Al Ain|2026-12-25:Jazira Abu Dhabi-Al Dhafra|2026-12-25:Shabab Al Ahly-Al-Wahda|2026-12-29:Al Ain-Ajman Club|2026-12-29:Dubai United-Khor Fakkan|2026-12-29:Sharjah SC-Al Nasr Dubai|2026-12-30:Al-Wahda-Hatta Club|2026-12-30:Jazira Abu Dhabi-Baniyas|2026-12-30:Shabab Al Ahly-Kalba",
- "forecast_at": "2026-12-23T16:25Z"
+ "forecast_key": "2026-12-24:Al Nasr Dubai-Khor Fakkan|2026-12-24:Sharjah SC-Al Ain|2026-12-25:Jazira Abu Dhabi-Al Dhafra|2026-12-25:Shabab Al Ahly-Al-Wahda|2026-12-29:Al Ain-Ajman Club|2026-12-29:Dubai United-Khor Fakkan|2026-12-29:Sharjah SC-Al Nasr Dubai|2026-12-30:Al-Wahda-Hatta Club|2026-12-30:Jazira Abu Dhabi-Baniyas|2026-12-30:Shabab Al Ahly-Kalba",
+ "forecast_at": "2026-12-23T16:37Z"
 }
