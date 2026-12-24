@@ -199,6 +199,11 @@
     "away": 3.04,
     "draw": 3.49
    },
+   "Al Ain — Ajman": {
+    "home": 1.3144654088050314,
+    "away": 7.73,
+    "draw": 5.55
+   },
    "Dubai United — Khor Fakkan Club": {
     "home": 2.35,
     "away": 2.8600000000000003,
@@ -209,18 +214,13 @@
     "away": 11.12,
     "draw": 7.06
    },
-   "Al Ain — Ajman": {
-    "home": 1.3144654088050314,
-    "away": 7.73,
-    "draw": 5.55
-   },
    "Shabab Al Ahli — Al Wahda": {
-    "home": 2.08,
-    "away": 3.16,
+    "home": 2.05,
+    "away": 3.22,
     "draw": 3.96
    }
   },
-  "checked_at": "2026-12-24T21:21Z"
+  "checked_at": "2026-12-24T22:27Z"
  },
  "pause_notice": "2026-12-23",
  "forecast_key": "2026-12-25:Jazira Abu Dhabi-Al Dhafra|2026-12-25:Shabab Al Ahly-Al-Wahda|2026-12-29:Al Ain-Ajman Club|2026-12-29:Dubai United-Khor Fakkan|2026-12-29:Sharjah SC-Al Nasr Dubai|2026-12-30:Al-Wahda-Hatta Club|2026-12-30:Jazira Abu Dhabi-Baniyas|2026-12-30:Shabab Al Ahly-Kalba",
