@@ -183,14 +183,14 @@
   },
   "pinnacle": {
    "Al-Nasr Dubai — Khor Fakkan Club": {
-    "home": 1.5524861878453038,
-    "away": 5.22,
-    "draw": 4.66
+    "home": 1.6024096385542168,
+    "away": 4.85,
+    "draw": 4.57
    },
    "Sharjah FC — Al Ain": {
-    "home": 3.92,
-    "away": 1.8264462809917354,
-    "draw": 3.99
+    "home": 3.9,
+    "away": 1.847457627118644,
+    "draw": 4.01
    },
    "Shabab Al Ahli — Al Wahda": {
     "home": 2.09,
@@ -203,7 +203,7 @@
     "draw": 6.84
    }
   },
-  "checked_at": "2026-12-24T02:38Z"
+  "checked_at": "2026-12-24T11:29Z"
  },
  "pause_notice": "2026-12-23",
  "forecast_key": "2026-12-24:Al Nasr Dubai-Khor Fakkan|2026-12-24:Sharjah SC-Al Ain|2026-12-25:Jazira Abu Dhabi-Al Dhafra|2026-12-25:Shabab Al Ahly-Al-Wahda|2026-12-29:Al Ain-Ajman Club|2026-12-29:Dubai United-Khor Fakkan|2026-12-29:Sharjah SC-Al Nasr Dubai|2026-12-30:Al-Wahda-Hatta Club|2026-12-30:Jazira Abu Dhabi-Baniyas|2026-12-30:Shabab Al Ahly-Kalba",
