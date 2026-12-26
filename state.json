@@ -125,8 +125,6 @@
  "runs": 394,
  "watch": {
   "fixtures": {
-   "4866884": "Jazira Abu Dhabi — Al Dhafra",
-   "4866883": "Shabab Al Ahly — Al-Wahda",
    "4866916": "Sharjah SC — Al Nasr Dubai",
    "4866921": "Dubai United — Khor Fakkan",
    "4866922": "Al Ain — Ajman Club",
@@ -139,7 +137,10 @@
    "4866874": "Baniyas — Sharjah SC",
    "4866878": "Khor Fakkan — Kalba",
    "4866879": "Al-Wahda — Jazira Abu Dhabi",
-   "4866880": "Hatta Club — Shabab Al Ahly"
+   "4866880": "Hatta Club — Shabab Al Ahly",
+   "4890684": "Al-Wahda — Al Dhafra",
+   "4890685": "Dubai United — Sharjah SC",
+   "4890682": "Ajman Club — Al Nasr Dubai"
   },
   "betcity": {
    "Дубай Юнайтед — Хаур-Факкан": {
@@ -216,38 +217,38 @@
    }
   },
   "pinnacle": {
+   "Sharjah FC — Al-Nasr Dubai": {
+    "home": 2.21,
+    "away": 3.01,
+    "draw": 3.61
+   },
    "Dubai United — Khor Fakkan Club": {
     "home": 2.29,
     "away": 2.9,
     "draw": 3.57
-   },
-   "Shabab Al Ahli — Al Ittihad Kalba": {
-    "home": 1.5494505494505495,
-    "away": 5.11,
-    "draw": 4.41
    },
    "Al Wahda — Hatta": {
     "home": 1.3597122302158273,
     "away": 7.12,
     "draw": 5.16
    },
-   "Al Jazira — Bani Yas": {
-    "home": 1.4444444444444444,
-    "away": 6.21,
-    "draw": 4.640000000000001
+   "Shabab Al Ahli — Al Ittihad Kalba": {
+    "home": 1.5494505494505495,
+    "away": 5.11,
+    "draw": 4.41
    },
    "Al Ain — Ajman": {
     "home": 1.3144654088050314,
     "away": 7.73,
     "draw": 5.55
    },
-   "Sharjah FC — Al-Nasr Dubai": {
-    "home": 2.21,
-    "away": 3.01,
-    "draw": 3.61
+   "Al Jazira — Bani Yas": {
+    "home": 1.4444444444444444,
+    "away": 6.21,
+    "draw": 4.640000000000001
    }
   },
-  "checked_at": "2026-12-25T22:25Z"
+  "checked_at": "2026-12-26T02:20Z"
  },
  "pause_notice": "2026-12-23",
  "forecast_key": "2026-12-29:Al Ain-Ajman Club|2026-12-29:Dubai United-Khor Fakkan|2026-12-29:Sharjah SC-Al Nasr Dubai|2026-12-30:Al-Wahda-Hatta Club|2026-12-30:Jazira Abu Dhabi-Baniyas|2026-12-30:Shabab Al Ahly-Kalba|2027-01-02:Al Dhafra-Ajman Club|2027-01-02:Al Wasl-Al Nasr Dubai|2027-01-02:Dubai United-Al Ain",
