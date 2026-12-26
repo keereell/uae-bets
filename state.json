@@ -218,9 +218,9 @@
   },
   "pinnacle": {
    "Sharjah FC — Al-Nasr Dubai": {
-    "home": 2.21,
-    "away": 3.01,
-    "draw": 3.61
+    "home": 2.13,
+    "away": 3.21,
+    "draw": 3.56
    },
    "Dubai United — Khor Fakkan Club": {
     "home": 2.29,
@@ -232,23 +232,23 @@
     "away": 7.12,
     "draw": 5.16
    },
-   "Shabab Al Ahli — Al Ittihad Kalba": {
-    "home": 1.5494505494505495,
-    "away": 5.11,
-    "draw": 4.41
+   "Al Jazira — Bani Yas": {
+    "home": 1.423728813559322,
+    "away": 6.43,
+    "draw": 4.720000000000001
    },
    "Al Ain — Ajman": {
     "home": 1.3144654088050314,
-    "away": 7.73,
-    "draw": 5.55
+    "away": 7.72,
+    "draw": 5.57
    },
-   "Al Jazira — Bani Yas": {
-    "home": 1.4444444444444444,
-    "away": 6.21,
-    "draw": 4.640000000000001
+   "Shabab Al Ahli — Al Ittihad Kalba": {
+    "home": 1.526315789473684,
+    "away": 5.27,
+    "draw": 4.48
    }
   },
-  "checked_at": "2026-12-26T02:20Z"
+  "checked_at": "2026-12-26T10:59Z"
  },
  "pause_notice": "2026-12-23",
  "forecast_key": "2026-12-29:Al Ain-Ajman Club|2026-12-29:Dubai United-Khor Fakkan|2026-12-29:Sharjah SC-Al Nasr Dubai|2026-12-30:Al-Wahda-Hatta Club|2026-12-30:Jazira Abu Dhabi-Baniyas|2026-12-30:Shabab Al Ahly-Kalba|2027-01-02:Al Dhafra-Ajman Club|2027-01-02:Al Wasl-Al Nasr Dubai|2027-01-02:Dubai United-Al Ain",
