@@ -231,16 +231,6 @@
     "away": 7.18,
     "draw": 5.16
    },
-   "Al Jazira — Bani Yas": {
-    "home": 1.4081632653061225,
-    "away": 6.92,
-    "draw": 4.93
-   },
-   "Al Dhafra — Ajman": {
-    "home": 3.72,
-    "away": 1.819672131147541,
-    "draw": 4.0600000000000005
-   },
    "Dubai United — Al Ain": {
     "home": 7.91,
     "away": 1.2710027100271002,
@@ -250,9 +240,19 @@
     "home": 1.5464480874316942,
     "away": 5.36,
     "draw": 4.48
+   },
+   "Al Jazira — Bani Yas": {
+    "home": 1.4081632653061225,
+    "away": 6.92,
+    "draw": 4.93
+   },
+   "Al Dhafra — Ajman": {
+    "home": 3.72,
+    "away": 1.819672131147541,
+    "draw": 4.0600000000000005
    }
   },
-  "checked_at": "2026-12-29T22:41Z"
+  "checked_at": "2026-12-29T23:01Z"
  },
  "pause_notice": "2026-12-23",
  "forecast_key": "2026-12-30:Al-Wahda-Hatta Club|2026-12-30:Jazira Abu Dhabi-Baniyas|2026-12-30:Shabab Al Ahly-Kalba|2027-01-02:Al Dhafra-Ajman Club|2027-01-02:Al Wasl-Al Nasr Dubai|2027-01-02:Dubai United-Al Ain|2027-01-03:Al-Wahda-Jazira Abu Dhabi|2027-01-03:Baniyas-Sharjah SC|2027-01-03:Hatta Club-Shabab Al Ahly|2027-01-03:Khor Fakkan-Kalba",
