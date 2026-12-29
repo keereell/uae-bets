@@ -147,30 +147,6 @@
    "4890681": "Al Wasl — Kalba"
   },
   "betcity": {
-   "Дубай Юнайтед — Хаур-Факкан": {
-    "Фактический исход|P1": 2.36,
-    "Фактический исход|P2": 2.7,
-    "Фактический исход|X": 3.5,
-    "Фора|Kf_F1": 1.74,
-    "Фора|Kf_F2": 1.98,
-    "Тотал|Tm": 2.17,
-    "Тотал|Tb": 1.61,
-    "Двойной исход|X2": 1.52,
-    "Двойной исход|12": 1.26,
-    "Двойной исход|1X": 1.41
-   },
-   "Аль-Шарджа — Аль-Наср Дубай": {
-    "Фактический исход|P1": 1.8,
-    "Фактический исход|P2": 4.0,
-    "Фактический исход|X": 3.6,
-    "Фора|Kf_F1": 1.33,
-    "Фора|Kf_F2": 3.0,
-    "Тотал|Tm": 1.9,
-    "Тотал|Tb": 1.8,
-    "Двойной исход|X2": 1.9,
-    "Двойной исход|12": 1.24,
-    "Двойной исход|1X": 1.2
-   },
    "Аль-Айн — Аджман": {
     "Фактический исход|P1": 1.32,
     "Фактический исход|P2": 7.4,
@@ -221,38 +197,28 @@
    }
   },
   "pinnacle": {
-   "Dubai United — Khor Fakkan Club": {
-    "home": 2.54,
-    "away": 2.59,
-    "draw": 3.8
-   },
    "Al Ain — Ajman": {
-    "home": 1.334448160535117,
-    "away": 7.91,
-    "draw": 5.71
-   },
-   "Sharjah FC — Al-Nasr Dubai": {
-    "home": 1.8264462809917354,
-    "away": 4.27,
-    "draw": 3.76
-   },
-   "Al Wahda — Hatta": {
-    "home": 1.3703703703703702,
-    "away": 7.01,
-    "draw": 5.07
-   },
-   "Shabab Al Ahli — Al Ittihad Kalba": {
-    "home": 1.53475935828877,
-    "away": 5.27,
-    "draw": 4.41
+    "home": 1.3333333333333333,
+    "away": 7.94,
+    "draw": 5.72
    },
    "Al Jazira — Bani Yas": {
     "home": 1.3968253968253967,
     "away": 6.76,
     "draw": 4.85
+   },
+   "Shabab Al Ahli — Al Ittihad Kalba": {
+    "home": 1.5464480874316942,
+    "away": 5.36,
+    "draw": 4.48
+   },
+   "Al Wahda — Hatta": {
+    "home": 1.3802281368821292,
+    "away": 7.18,
+    "draw": 5.16
    }
   },
-  "checked_at": "2026-12-29T12:46Z"
+  "checked_at": "2026-12-29T13:17Z"
  },
  "pause_notice": "2026-12-23",
  "forecast_key": "2026-12-29:Al Ain-Ajman Club|2026-12-29:Dubai United-Khor Fakkan|2026-12-29:Sharjah SC-Al Nasr Dubai|2026-12-30:Al-Wahda-Hatta Club|2026-12-30:Jazira Abu Dhabi-Baniyas|2026-12-30:Shabab Al Ahly-Kalba|2027-01-02:Al Dhafra-Ajman Club|2027-01-02:Al Wasl-Al Nasr Dubai|2027-01-02:Dubai United-Al Ain|2027-01-03:Al-Wahda-Jazira Abu Dhabi|2027-01-03:Baniyas-Sharjah SC|2027-01-03:Hatta Club-Shabab Al Ahly|2027-01-03:Khor Fakkan-Kalba",
