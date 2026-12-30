@@ -219,14 +219,9 @@
   },
   "pinnacle": {
    "Al Wahda — Hatta": {
-    "home": 1.4098360655737705,
-    "away": 7.02,
-    "draw": 5.02
-   },
-   "Al Jazira — Bani Yas": {
-    "home": 1.4048582995951417,
-    "away": 7.06,
-    "draw": 5.05
+    "home": 1.4694835680751175,
+    "away": 6.28,
+    "draw": 4.74
    },
    "Al Wasl — Al-Nasr Dubai": {
     "home": 1.5649717514124295,
@@ -244,12 +239,17 @@
     "draw": 4.0600000000000005
    },
    "Shabab Al Ahli — Al Ittihad Kalba": {
-    "home": 1.5181347150259068,
-    "away": 5.68,
-    "draw": 4.65
+    "home": 1.6134969325153374,
+    "away": 5.41,
+    "draw": 4.09
+   },
+   "Al Jazira — Bani Yas": {
+    "home": 1.3952569169960474,
+    "away": 7.23,
+    "draw": 5.11
    }
   },
-  "checked_at": "2026-12-30T11:53Z"
+  "checked_at": "2026-12-30T12:31Z"
  },
  "pause_notice": "2026-12-23",
  "forecast_key": "2026-12-30:Al-Wahda-Hatta Club|2026-12-30:Jazira Abu Dhabi-Baniyas|2026-12-30:Shabab Al Ahly-Kalba|2027-01-02:Al Dhafra-Ajman Club|2027-01-02:Al Wasl-Al Nasr Dubai|2027-01-02:Dubai United-Al Ain|2027-01-03:Al-Wahda-Jazira Abu Dhabi|2027-01-03:Baniyas-Sharjah SC|2027-01-03:Hatta Club-Shabab Al Ahly|2027-01-03:Khor Fakkan-Kalba",
