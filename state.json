@@ -119,10 +119,34 @@
    "кэф": 1.52,
    "ярус": "3",
    "at": "2026-12-29T13:19Z"
+  },
+  "Банияс — Аль-Шарджа|Тотал|2.5|Бол": {
+   "ev": 0.19066721399280362,
+   "кэф": 1.87,
+   "ярус": "?",
+   "at": "2026-12-30T16:55Z"
+  },
+  "Аль-Вахда Абу-Даби — Аль-Джазира|1X2||1": {
+   "ev": 0.43421764189932666,
+   "кэф": 3.5,
+   "ярус": "3",
+   "at": "2026-12-30T16:55Z"
+  },
+  "Аль-Вахда Абу-Даби — Аль-Джазира|Фора||Ф1 (+0)": {
+   "ev": 0.3121719132175488,
+   "кэф": 2.6,
+   "ярус": "3",
+   "at": "2026-12-30T16:55Z"
+  },
+  "Аль-Вахда Абу-Даби — Аль-Джазира|Двойной исход||1X": {
+   "ev": 0.18175321274299883,
+   "кэф": 1.8,
+   "ярус": "3",
+   "at": "2026-12-30T16:55Z"
   }
  },
- "last_run": "2026-12-30T12:33Z",
- "runs": 416,
+ "last_run": "2026-12-30T16:55Z",
+ "runs": 417,
  "watch": {
   "fixtures": {
    "4866918": "Al-Wahda — Hatta Club",
@@ -269,6 +293,6 @@
   "checked_at": "2026-12-30T16:53Z"
  },
  "pause_notice": "2026-12-23",
- "forecast_key": "2026-12-30:Al-Wahda-Hatta Club|2026-12-30:Jazira Abu Dhabi-Baniyas|2026-12-30:Shabab Al Ahly-Kalba|2027-01-02:Al Dhafra-Ajman Club|2027-01-02:Al Wasl-Al Nasr Dubai|2027-01-02:Dubai United-Al Ain|2027-01-03:Al-Wahda-Jazira Abu Dhabi|2027-01-03:Baniyas-Sharjah SC|2027-01-03:Hatta Club-Shabab Al Ahly|2027-01-03:Khor Fakkan-Kalba",
- "forecast_at": "2026-12-29T17:02Z"
+ "forecast_key": "2027-01-02:Al Dhafra-Ajman Club|2027-01-02:Al Wasl-Al Nasr Dubai|2027-01-02:Dubai United-Al Ain|2027-01-03:Al-Wahda-Jazira Abu Dhabi|2027-01-03:Baniyas-Sharjah SC|2027-01-03:Hatta Club-Shabab Al Ahly|2027-01-03:Khor Fakkan-Kalba",
+ "forecast_at": "2026-12-30T16:55Z"
 }
