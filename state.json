@@ -256,6 +256,21 @@
     "away": 1.8,
     "draw": 3.9
    },
+   "Bani Yas — Sharjah FC": {
+    "home": 4.04,
+    "away": 1.7936507936507935,
+    "draw": 3.84
+   },
+   "Dubai United — Al Ain": {
+    "home": 7.23,
+    "away": 1.3125,
+    "draw": 5.88
+   },
+   "Hatta — Shabab Al Ahli": {
+    "home": 6.05,
+    "away": 1.4132231404958677,
+    "draw": 5.08
+   },
    "Al Dhafra — Ajman": {
     "home": 3.72,
     "away": 1.819672131147541,
@@ -270,24 +285,9 @@
     "home": 2.9,
     "away": 2.35,
     "draw": 3.46
-   },
-   "Hatta — Shabab Al Ahli": {
-    "home": 6.05,
-    "away": 1.4132231404958677,
-    "draw": 5.08
-   },
-   "Dubai United — Al Ain": {
-    "home": 7.23,
-    "away": 1.3125,
-    "draw": 5.88
-   },
-   "Bani Yas — Sharjah FC": {
-    "home": 4.04,
-    "away": 1.7936507936507935,
-    "draw": 3.84
    }
   },
-  "checked_at": "2026-12-31T12:52Z"
+  "checked_at": "2026-12-31T17:01Z"
  },
  "pause_notice": "2026-12-23",
  "forecast_key": "2027-01-02:Al Dhafra-Ajman Club|2027-01-02:Al Wasl-Al Nasr Dubai|2027-01-02:Dubai United-Al Ain|2027-01-03:Al-Wahda-Jazira Abu Dhabi|2027-01-03:Baniyas-Sharjah SC|2027-01-03:Hatta Club-Shabab Al Ahly|2027-01-03:Khor Fakkan-Kalba",
